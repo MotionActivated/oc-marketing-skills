@@ -136,3 +136,65 @@ The Blue Ocean positioning: not a better copywriting course. A client acquisitio
 **Verdict:** Skip OC-Blue-Ocean-Meta. Proceed directly to Offer-Architect (audit the 4% conversion bottleneck) and Wizard-Creative (improve copy execution).
 
 Blue Ocean applies when strategy is the problem. When execution is the problem, execution skills apply. Misapplying Blue Ocean to a copy optimization task wastes time and produces irrelevant output.
+
+---
+
+## Example 4: BOI Index — Killing an Idea Fast
+
+**Input:**
+"I'm thinking of building a Telegram bot that gives daily AI prompts to marketers. Thoughts?"
+
+**BOI Index Triage:**
+
+```
+BOI INDEX TRIAGE
+----------------
+Idea: Daily AI prompt delivery bot for marketers via Telegram
+
+Utility: KILL — "Daily AI prompts" is a commodity. There are hundreds of prompt newsletters, databases, and tools. A Telegram bot adds a delivery mechanism but not differentiated value. The buyer's status quo (Google, Reddit, existing newsletters) is adequate. No 10x case.
+
+Price: KILL (downstream of Utility failure) — If utility is weak, no price point makes this a no-brainer. Could potentially charge $5–10/mo but churn would be immediate once novelty fades.
+
+Cost: PASS — A Telegram bot is low build cost. Delivery is automatable. Operationally feasible.
+
+Adoption: PASS — Telegram opt-in is low friction. First-use barrier is minimal.
+
+Verdict: KILL
+Revise path: The delivery mechanism (Telegram bot) and cost structure are fine. The utility is the failure. If the bot delivered something genuinely differentiated — e.g., prompts trained on your specific industry's top-performing copy, with weekly A/B test results — the utility case becomes defensible. That's a different product.
+```
+
+---
+
+## Example 5: PMS Portfolio Map — Solo Founder with Parallel Projects
+
+**Input:**
+"I'm running: an AI agent security protocol (Sentinel), a skills marketplace for agents, a job application automation tool (ProApply), and an auction platform (BidYear). Help me figure out where to focus."
+
+**PMS Portfolio Map:**
+
+```
+PMS PORTFOLIO MAP
+-----------------
+Sentinel Protocol → PIONEER
+  Evidence: Cryptographic instruction provenance enforcement for AI agents. No direct competitor at this abstraction layer. Category-defining if executed. Structural moat via patent-pending architecture.
+  Action: Invest — this is the asymmetric bet. Protect IP aggressively. Whitepaper and positioning are the near-term leverage points.
+
+Agent Skills Marketplace → MIGRATOR
+  Evidence: Above-market concept (structured .md skill format, agent-agnostic) but the marketplace category has precedents (GPT Store, etc.). Differentiated by format and governance layer, not yet Pioneer.
+  Action: ERRC candidate — the Pioneer move is building the governance and provenance layer INTO the marketplace so skills have verified lineage. That would be category-defining. Without it, it's a better GPT store.
+
+ProApply AI → SETTLER
+  Evidence: Job application automation is a crowded category. Multiple competitors with similar positioning. Competes on execution quality, not structural differentiation.
+  Action: Minimize. Use for cash flow if generating revenue. Do not invest in feature development. Consider whether an ERRC move exists — if not, this is a managed decline asset.
+
+BidYear → SETTLER
+  Evidence: Auction platform is a mature category. No Blue Ocean signal in the description.
+  Action: Minimize or sunset if not generating material revenue. Capital and attention belong with Pioneer assets.
+
+Portfolio Health:
+  Pioneer count: 1 (Sentinel)
+  Migrator count: 1 (Skills Marketplace)
+  Settler count: 2 (ProApply, BidYear)
+  Time allocation to Settlers: Unknown — but if > 20%, rebalance immediately
+  Recommended shift: Sentinel gets primary focus. Skills Marketplace gets ERRC analysis to find the Pioneer move. Settlers get minimized or sunseted.
+```

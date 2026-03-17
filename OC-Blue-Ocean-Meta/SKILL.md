@@ -105,6 +105,77 @@ Tier 2 (Refusers): Who are they? What assumption about the category did they rej
 Tier 3 (Unexplored): What adjacent problem exists that your mechanism could solve for an entirely different audience?
 ```
 
+## BOI Index — Idea Triage Gate
+
+Before committing resources to any Blue Ocean idea, run the Blue Ocean Idea Index. This is a four-question kill test. It exists to prevent pursuing ideas that look strategically differentiated but fail on commercial viability.
+
+**The four questions:**
+
+| Question | What It Tests | Kill Threshold |
+|----------|--------------|---------------|
+| **Utility** | Is this 10x clearer or more valuable to a specific buyer than their status quo? | If the buyer wouldn't immediately understand why this is better, kill it |
+| **Price** | Can you price this as a no-brainer given the utility delivered? | If the price required to be profitable feels high relative to perceived value, the utility case is too weak |
+| **Cost** | Can you deliver this with your current resources or agent stack without unsustainable operational burden? | If delivery requires building something entirely new before generating revenue, reassess |
+| **Adoption** | What is the single biggest friction to trying this once — and can you remove it? | If the adoption barrier cannot be eliminated or dramatically reduced, the idea will stall regardless of quality |
+
+All four must pass. One failure kills the idea at this stage — not forever, but until the failing dimension is resolved.
+
+```
+BOI INDEX TRIAGE
+----------------
+Idea: [One sentence description]
+
+Utility: Pass / Kill — [Why the buyer would or would not immediately see 10x value]
+Price: Pass / Kill — [Whether no-brainer pricing is achievable at sustainable margin]
+Cost: Pass / Kill — [Whether delivery is feasible with current resources]
+Adoption: Pass / Kill — [What the friction to first use is and whether it can be removed]
+
+Verdict: Proceed / Revise / Kill
+Revise path (if applicable): [Which dimension failed and what would need to change]
+```
+
+**Usage:** Run BOI Index on every new product, offer, or market entry idea before any build or marketing investment. For solo operators with parallel project portfolios, this is the primary tool for deciding what gets time and what gets shelved.
+
+## PMS Portfolio Map — Pioneer, Migrator, Settler
+
+Manages a portfolio of projects or offers by categorizing them according to their Blue Ocean potential. Prevents over-investment in red ocean work while ensuring Pioneer-level bets are being made.
+
+| Category | Definition | Strategic Posture |
+|----------|-----------|------------------|
+| **Pioneer** | Unprecedented value — a genuine Blue Ocean move that makes competition irrelevant | Protect and invest. These are the long-term asymmetric bets. |
+| **Migrator** | Above-market offering — better than the standard, not yet category-defining | Develop selectively. Can be pushed into Pioneer territory via ERRC. |
+| **Settler** | Me-too offering — competes on the same terms as everyone else | Minimize. Use for cash flow only. Do not over-invest. |
+
+### Portfolio Audit Protocol
+
+List every active project, product, or offer. Assign each to Pioneer, Migrator, or Settler. Then answer:
+
+1. What percentage of your time and resources is going to Settlers? (Should be as low as possible)
+2. Do you have at least one active Pioneer? (If not, you are fully in the red ocean)
+3. Which Migrators have the clearest path to Pioneer via an ERRC move?
+4. Which Settlers can be sunset or minimized without material revenue impact?
+
+```
+PMS PORTFOLIO MAP
+-----------------
+Project/Offer: [Name] → Pioneer / Migrator / Settler
+  Evidence: [Why it belongs in this category]
+  Action: [Invest / Develop / Minimize / ERRC candidate]
+
+Project/Offer: [Name] → Pioneer / Migrator / Settler
+  Evidence: [Why it belongs in this category]
+  Action: [Invest / Develop / Minimize / ERRC candidate]
+
+Portfolio Health:
+  Pioneer count: [N]
+  Migrator count: [N]
+  Settler count: [N]
+  Time allocation to Settlers: [%] — target below 20%
+  Recommended shift: [What to stop, start, or push]
+```
+
+**For solo founders:** The PMS map is the antidote to parallel project sprawl. It forces an honest classification of what is genuinely differentiated vs. what is familiar and comfortable but strategically low-value.
+
 ## Blue Ocean Strategy Output
 
 After completing ERRC, BOI, and Non-Customer analysis, produce:
